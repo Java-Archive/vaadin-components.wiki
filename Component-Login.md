@@ -8,7 +8,7 @@ creating smaller apps, demos, and so on.
 For this I created the component, da work with dependencies instead of copy-paste. even in my examples.
 
 ## How it looks like ?
-![_data/RapidPM_Vaadin_Component-Login.gif](_data/RapidPM_Vaadin_Component-Login.gif)
+![https://github.com/vaadin-developer/vaadin-components/wiki/_data/component-login/RapidPM_Vaadin_Component-Login.gif](https://github.com/vaadin-developer/vaadin-components/wiki/_data/component-login/RapidPM_Vaadin_Component-Login.gif)
 
 
 ## How?
