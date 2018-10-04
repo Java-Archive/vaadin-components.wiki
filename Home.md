@@ -6,9 +6,10 @@
 # Vaadin Components and more
 This is the wiki for the Vaadin Components.
 
+## 00.07.06-RPM-SNAPSHOT
 
 
-## 00.01.00-RPM
+## 00.07.05-RPM
 * Fluent API
     * Component - the generic version
     * TextField
